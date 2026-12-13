@@ -1,0 +1,63 @@
+#pragma once
+
+// Compile-time defaults for the AirGradient CYD display firmware.
+//
+// HOW TO USE:
+//   1. Copy this file to config_defaults.h in the same directory:
+//        cp include/config_defaults.h.example include/config_defaults.h
+//   2. Fill in your real values below.
+//   3. Build and flash. config_defaults.h is git-ignored — never commit it.
+//
+// All values here are defaults only. At runtime they are overridden by
+// settings stored in NVS flash, which are written through the captive
+// portal: after 3 failed WiFi connection attempts the device opens its
+// own access point (see AP_NAME / AP_PASS below). Connect to it with
+// your phone/laptop, browse to http://192.168.4.1, edit the values and
+// save — the device reboots with the new settings. You can therefore
+// also ship placeholders here and configure everything over the portal.
+
+// --- WiFi credentials -------------------------------------------------------
+
+// SSID (name) of the 2.4 GHz WiFi network the ESP32 should join.
+// The ESP32 does NOT support 5 GHz networks.
+#define WIFI_SSID       "YOUR_WIFI_SSID"
+
+// Password (pre-shared key) of that network. Empty string for open networks.
+#define WIFI_PASS       "YOUR_WIFI_PASS"
+
+// --- AirGradient sensors ----------------------------------------------------
+
+// Static LAN IP of the INDOOR monitor (AirGradient ONE).
+// Poll via HTTP GET http://<INDOOR_IP>/measures/current every 20 seconds.
+// Tip: reserve this IP in your router's DHCP settings so it never changes.
+#define INDOOR_IP       "192.168.1.50"   // AirGradient ONE (indoor)
+
+// Static LAN IP of the OUTDOOR monitor (AirGradient Open Air).
+// Same polling mechanism as the indoor unit.
+#define OUTDOOR_IP      "192.168.1.51"   // AirGradient Open Air (outdoor)
+
+// --- Display labels ---------------------------------------------------------
+
+// Label shown on the indoor card of the main screen (page 1).
+// Keep it short — the card is only 156 px wide.
+#define INDOOR_NAME     "INDOOR"
+
+// Label shown on the outdoor card of the main screen (page 1).
+#define OUTDOOR_NAME    "OUTDOOR"
+
+// --- Captive portal (WiFi recovery) -----------------------------------------
+
+// Name of the temporary WiFi access point the device creates after 3
+// consecutive WiFi failures, so you can re-enter credentials.
+// Connect to this AP and open http://192.168.4.1 to configure.
+#define AP_NAME         "AirGradientAP"
+
+// Password of that access point. WPA2 requires at least 8 characters.
+#define AP_PASS         "mineyourair"
+
+// --- Rain forecast location (Open-Meteo) ------------------------------------
+
+// Latitude and longitude for hourly rain forecast (e.g. "37.7749", "-122.4194").
+// Leave empty ("") to auto-detect approximate city location via IP at boot.
+#define WEATHER_LAT     ""
+#define WEATHER_LON     ""

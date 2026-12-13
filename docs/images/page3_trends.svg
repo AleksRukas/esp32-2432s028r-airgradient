@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 320 240" role="img" aria-label="Page 3 — Live Trend Sparklines">
+  <rect width="320" height="240" rx="8" fill="#080808"/>
+  <text x="6" y="16" fill="#ffffff" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.3">TRENDS</text>
+  <rect x="242" y="12" width="2" height="3" fill="#20d24a"/>
+  <rect x="246" y="10" width="2" height="5" fill="#20d24a"/>
+  <rect x="250" y="8" width="2" height="7" fill="#20d24a"/>
+  <rect x="254" y="6" width="2" height="9" fill="#20d24a"/>
+  <text x="290" y="14" text-anchor="end" fill="#e6e2e6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">8s</text>
+  <circle cx="306" cy="11" r="3" fill="#20daff"/>
+  <circle cx="306" cy="11" r="1" fill="#080808"/>
+  <line x1="306" y1="5" x2="306" y2="7" stroke="#20daff" stroke-width="1.2"/>
+  <line x1="306" y1="15" x2="306" y2="17" stroke="#20daff" stroke-width="1.2"/>
+  <line x1="300" y1="11" x2="302" y2="11" stroke="#20daff" stroke-width="1.2"/>
+  <line x1="310" y1="11" x2="312" y2="11" stroke="#20daff" stroke-width="1.2"/>
+  <rect x="4" y="24" width="312" height="92" rx="7" fill="#101418" stroke="#292c31" stroke-width="1"/>
+  <circle cx="14" cy="34" r="3" fill="#20d24a"/>
+  <text x="22" y="37" fill="#20d24a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">PM2.5 IN 4.8</text>
+  <circle cx="124" cy="34" r="3" fill="#20daff"/>
+  <text x="132" y="37" fill="#20daff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">OUT 14.5</text>
+  <text x="308" y="37" text-anchor="end" fill="#cdcecd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">8m</text>
+  <line x1="12" y1="46" x2="278" y2="46" stroke="#292c31" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="12" y1="75" x2="278" y2="75" stroke="#292c31" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="12" y1="104" x2="278" y2="104" stroke="#292c31" stroke-width="1"/>
+  <line x1="12" y1="69.2" x2="278" y2="69.2" stroke="#8b7908" stroke-width="1" stroke-dasharray="3 3"/>
+  <polygon points="12,104 12.0,86.0 23.1,86.6 34.2,86.9 45.2,87.2 56.3,88.0 67.4,88.3 78.5,87.8 89.6,86.9 100.7,85.7 111.8,84.3 122.8,83.4 133.9,84.0 145.0,85.4 156.1,86.9 167.2,88.0 178.2,88.9 189.3,89.5 200.4,89.8 211.5,90.1 222.6,90.4 233.7,90.1 244.8,89.5 255.8,89.2 266.9,89.8 278.0,90.1 278,104" fill="#103820"/>
+  <polyline points="12.0,86.0 23.1,86.6 34.2,86.9 45.2,87.2 56.3,88.0 67.4,88.3 78.5,87.8 89.6,86.9 100.7,85.7 111.8,84.3 122.8,83.4 133.9,84.0 145.0,85.4 156.1,86.9 167.2,88.0 178.2,88.9 189.3,89.5 200.4,89.8 211.5,90.1 222.6,90.4 233.7,90.1 244.8,89.5 255.8,89.2 266.9,89.8 278.0,90.1" fill="none" stroke="#20d24a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="278.0" cy="90.1" r="3" fill="#20d24a" stroke="#ffffff" stroke-width="1"/>
+  <polyline points="12.0,71.5 23.1,70.7 34.2,68.9 45.2,67.5 56.3,66.3 67.4,66.9 78.5,65.1 89.6,63.1 100.7,61.1 111.8,59.9 122.8,58.8 133.9,60.5 145.0,62.2 156.1,63.4 167.2,64.0 178.2,62.8 189.3,61.7 200.4,60.2 211.5,59.3 222.6,60.8 233.7,61.4 244.8,62.0 255.8,61.1 266.9,61.7 278.0,62.0" fill="none" stroke="#20daff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="278.0" cy="62.0" r="3" fill="#20daff" stroke="#ffffff" stroke-width="1"/>
+  <text x="310" y="51" text-anchor="end" fill="#cdcecd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5">20</text>
+  <text x="310" y="106" text-anchor="end" fill="#cdcecd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5">0</text>
+  <rect x="4" y="122" width="312" height="94" rx="7" fill="#101418" stroke="#292c31" stroke-width="1"/>
+  <circle cx="14" cy="132" r="3" fill="#20d24a"/>
+  <text x="22" y="135" fill="#20d24a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600">CO2 IN 642 ppm</text>
+  <text x="308" y="135" text-anchor="end" fill="#cdcecd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8">25/60</text>
+  <line x1="12" y1="144" x2="278" y2="144" stroke="#292c31" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="12" y1="174" x2="278" y2="174" stroke="#292c31" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="12" y1="204" x2="278" y2="204" stroke="#292c31" stroke-width="1"/>
+  <line x1="12" y1="158.1" x2="278" y2="158.1" stroke="#8b4408" stroke-width="1" stroke-dasharray="3 3"/>
+  <polygon points="12,204 12.0,187.8 23.1,186.7 34.2,185.6 45.2,183.9 56.3,182.1 67.4,180.0 78.5,177.5 89.6,175.1 100.7,172.6 111.8,170.1 122.8,167.6 133.9,165.9 145.0,164.1 156.1,163.1 167.2,164.5 178.2,167.3 189.3,170.8 200.4,174.4 211.5,177.2 222.6,179.3 233.7,180.7 244.8,181.8 255.8,182.5 266.9,183.0 278.0,183.4 278,204" fill="#103820"/>
+  <polyline points="12.0,187.8 23.1,186.7 34.2,185.6 45.2,183.9 56.3,182.1 67.4,180.0 78.5,177.5 89.6,175.1 100.7,172.6 111.8,170.1 122.8,167.6 133.9,165.9 145.0,164.1 156.1,163.1 167.2,164.5 178.2,167.3 189.3,170.8 200.4,174.4 211.5,177.2 222.6,179.3 233.7,180.7 244.8,181.8 255.8,182.5 266.9,183.0 278.0,183.4" fill="none" stroke="#20d24a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="278.0" cy="183.4" r="3" fill="#20d24a" stroke="#ffffff" stroke-width="1"/>
+  <text x="310" y="149" text-anchor="end" fill="#cdcecd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5">1200</text>
+  <text x="310" y="206" text-anchor="end" fill="#cdcecd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="7.5">350</text>
+  <circle cx="133" cy="228.5" r="2.2" fill="#292c31"/>
+  <circle cx="145" cy="228.5" r="2.2" fill="#292c31"/>
+  <rect x="155" y="226" width="16" height="5" rx="2.5" fill="#20daff"/>
+  <circle cx="179" cy="228.5" r="2.2" fill="#292c31"/>
+
+</svg>

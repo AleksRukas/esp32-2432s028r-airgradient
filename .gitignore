@@ -1,0 +1,16 @@
+.kilocode/
+.qodo/
+node_modules/
+build/
+.pio/
+*.o
+*.a
+*.bin
+*.elf
+*.map
+sdkconfig
+sdkconfig.old
+deps.lock
+
+# Local secrets — copy from config_defaults.h.example
+include/config_defaults.h
